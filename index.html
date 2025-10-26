@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abien Serenity by EK - Build with Us</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Brand Logo (Fixed) -->
+    <div class="brand-logo">
+        <span>Abien Serenity by EK</span>
+    </div>
+
+    <!-- Navigation Dots -->
+    <div class="nav-dots">
+        <button class="dot active" data-section="0"></button>
+        <button class="dot" data-section="1"></button>
+        <button class="dot" data-section="2"></button>
+        <button class="dot" data-section="3"></button>
+    </div>
+
+    <!-- Booklet Navigation -->
+    <button class="nav-btn prev-btn" id="prevBtn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+    <button class="nav-btn next-btn" id="nextBtn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- Moving Dots Canvas (Only on Home) -->
+    <canvas id="dotsCanvas" class="dots-canvas"></canvas>
+
+    <!-- Main Container -->
+    <div class="container">
+        <div class="slider-wrapper" id="sliderWrapper">
+            
+            <!-- Section 1: Home -->
+            <section class="slide active" id="home">
+                <div class="slide-content">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            Creating Digital
+                            <span class="gradient-text">Excellence</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            Where innovation meets artistry. We craft digital experiences that inspire, engage, and transform your vision into reality.
+                        </p>
+                        <div class="hero-cta">
+                            <button class="cta-primary">Build with Us</button>
+                            <button class="cta-secondary">Explore Our Work</button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="floating-card">
+                            <div class="card-gradient"></div>
+                            <div class="card-content">
+                                <div class="card-icon">🎨</div>
+                                <h3>Creative Vision</h3>
+                                <p>Transforming ideas into stunning digital realities</p>
+                            </div>
+                        </div>
+                        <div class="floating-card delayed">
+                            <div class="card-gradient"></div>
+                            <div class="card-content">
+                                <div class="card-icon">⚡</div>
+                                <h3>Technical Excellence</h3>
+                                <p>Cutting-edge solutions built to perfection</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Services -->
+            <section class="slide" id="services">
+                <div class="slide-content">
+                    <div class="section-header">
+                        <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+                        <p class="section-subtitle">Comprehensive digital solutions tailored to your needs</p>
+                    </div>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">🌐</div>
+                            <h3>Web Development</h3>
+                            <p>Custom websites and web applications built with modern technologies and responsive design.</p>
+                            <ul class="service-features">
+                                <li>Responsive Design</li>
+                                <li>Modern Frameworks</li>
+                                <li>SEO Optimization</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">📱</div>
+                            <h3>Mobile Apps</h3>
+                            <p>Native and cross-platform mobile applications that deliver exceptional user experiences.</p>
+                            <ul class="service-features">
+                                <li>iOS & Android</li>
+                                <li>Cross-Platform</li>
+                                <li>User-Centric Design</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">🎨</div>
+                            <h3>UI/UX Design</h3>
+                            <p>Beautiful, intuitive interfaces that enhance user engagement and drive conversions.</p>
+                            <ul class="service-features">
+                                <li>User Research</li>
+                                <li>Prototype Design</li>
+                                <li>Brand Identity</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">☁️</div>
+                            <h3>Cloud Solutions</h3>
+                            <p>Scalable cloud infrastructure and deployment solutions for modern applications.</p>
+                            <ul class="service-features">
+                                <li>Cloud Architecture</li>
+                                <li>DevOps Integration</li>
+                                <li>Performance Optimization</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: Brands & Collaborations -->
+            <section class="slide" id="brands">
+                <div class="slide-content">
+                    <div class="section-header">
+                        <h2 class="section-title">Trusted <span class="gradient-text">Partners</span></h2>
+                        <p class="section-subtitle">Collaborating with industry leaders to create exceptional results</p>
+                    </div>
+                    <div class="brands-showcase">
+                        <div class="brand-category">
+                            <h3>Technology Partners</h3>
+                            <div class="brand-logos">
+                                <div class="brand-item">
+                                    <div class="brand-logo-placeholder">🚀</div>
+                                    <span>Innovation Labs</span>
+                                </div>
+                                <div class="brand-item">
+                                    <div class="brand-logo-placeholder">⚡</div>
+                                    <span>TechForward</span>
+                                </div>
+                                <div class="brand-item">
+                                    <div class="brand-logo-placeholder">🌟</div>
+                                    <span>Digital Pioneers</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="brand-category">
+                            <h3>Creative Collaborations</h3>
+                            <div class="brand-logos">
+                                <div class="brand-item">
+                                    <div class="brand-logo-placeholder">🎨</div>
+                                    <span>Artisan Studios</span>
+                                </div>
+                                <div class="brand-item">
+                                    <div class="brand-logo-placeholder">✨</div>
+                                    <span>Design Collective</span>
+                                </div>
+                                <div class="brand-item">
+                                    <div class="brand-logo-placeholder">🌈</div>
+                                    <span>Creative Hub</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="collaboration-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Projects Delivered</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">25+</div>
+                                <div class="stat-label">Happy Clients</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">Satisfaction Rate</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Future Lab -->
+            <section class="slide" id="future-lab">
+                <div class="slide-content">
+                    <div class="section-header">
+                        <h2 class="section-title">Future <span class="gradient-text">Lab</span></h2>
+                        <p class="section-subtitle">Exploring tomorrow's technologies today</p>
+                    </div>
+                    <div class="lab-content">
+                        <div class="lab-projects">
+                            <div class="lab-project">
+                                <div class="project-icon">🤖</div>
+                                <h3>AI Integration</h3>
+                                <p>Exploring artificial intelligence and machine learning solutions for next-generation applications.</p>
+                                <div class="project-status">In Development</div>
+                            </div>
+                            <div class="lab-project">
+                                <div class="project-icon">🥽</div>
+                                <h3>AR/VR Experiences</h3>
+                                <p>Creating immersive augmented and virtual reality experiences that blur the line between digital and physical.</p>
+                                <div class="project-status">Research Phase</div>
+                            </div>
+                            <div class="lab-project">
+                                <div class="project-icon">⚡</div>
+                                <h3>Edge Computing</h3>
+                                <p>Pioneering edge computing solutions for ultra-fast, low-latency applications.</p>
+                                <div class="project-status">Prototype</div>
+                            </div>
+                        </div>
+                        <div class="lab-vision">
+                            <div class="vision-card">
+                                <h3>Our Vision</h3>
+                                <p>To push the boundaries of what's possible in digital innovation, creating solutions that don't just meet today's needs but anticipate tomorrow's possibilities.</p>
+                            </div>
+                            <div class="contact-section">
+                                <h3>Let's Build the Future</h3>
+                                <p>Ready to explore what's next? Get in touch and let's create something extraordinary together.</p>
+                                <div class="contact-info">
+                                    <a href="mailto:contact@abienserenity.com" class="contact-email">
+                                        contact@abienserenity.com
+                                    </a>
+                                </div>
+                                <button class="cta-primary">Start a Project</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
